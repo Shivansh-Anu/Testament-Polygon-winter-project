@@ -1,0 +1,88 @@
+====================================================================================
+TESTAMENT (POLYGON · IIT GUWAHATI) — MONTE CARLO FANTASY OPTIMIZER
+Match: 3rd Test, South Africa vs England | 3–7 Jan 2027 | Newlands, Cape Town
+Simulations: 10,000 | Fixed Seed: 42 | Strategy: Balanced (lambda = 0.25)
+====================================================================================
+
+[1] INDIVIDUAL PLAYER PROJECTIONS (ALL 32 ELIGIBLE SQUAD PLAYERS)
+------------------------------------------------------------------------------------
+Player                 Tm  Cat  pPlay B.Elig   Mean    SD   P10   P90   Util
+------------------------------------------------------------------------------------
+Marco Jansen           SA  AR    0.97     NO  193.4 107.2  71.0 331.0  166.6
+Gus Atkinson           ENG BOWL  0.90     NO  173.1 106.9  12.0 315.0  146.3
+Kagiso Rabada          SA  BOWL  0.98     NO  167.7  89.1  63.0 289.0  145.4
+Joe Root               ENG BAT   0.99     NO  163.5 116.8  40.0 319.0  134.3
+Ryan Rickelton         SA  WK    0.99     NO  155.7  99.8  50.0 287.0  130.7
+Simon Harmer           SA  BOWL  0.92    YES  150.8  91.2  31.0 272.0  128.0
+Ollie Robinson         ENG BOWL  0.88     NO  148.2  97.2   0.0 276.0  123.9
+Marques Ackerman       SA  BAT   0.95     NO  148.9 120.7  18.0 309.1  118.7
+Wiaan Mulder           SA  AR    0.95     NO  137.9  92.4  33.0 259.0  114.8
+Harry Brook            ENG BAT   0.97     NO  139.3 106.9  26.0 284.0  112.6
+Jordan Cox             ENG WK    0.94     NO  135.6  92.9  36.0 258.0  112.4
+David Bedingham        SA  BAT   0.96     NO  133.2 105.5  19.0 275.0  106.8
+Temba Bavuma           SA  BAT   0.99     NO  128.5  98.0  26.0 259.0  104.0
+Anrich Nortje          SA  BOWL  0.78     NO  124.3  98.8   0.0 258.0   99.6
+Ben Duckett            ENG BAT   0.97     NO  115.8  89.7  21.0 239.0   93.4
+Aiden Markram          SA  AR    0.94     NO  107.9  81.6  19.0 217.0   87.5
+Dan Lawrence           ENG AR    0.80     NO   92.3  78.2   0.0 197.0   72.8
+Jofra Archer           ENG BOWL  0.72     NO   86.0  77.4   0.0 192.0   66.7
+Emilio Gay             ENG BAT   0.90     NO   83.2  72.3   0.0 180.0   65.1
+Tony de Zorzi          SA  BAT   0.90     NO   77.8  68.9   0.0 171.0   60.6
+Liam Patterson-White   ENG BOWL  0.68    YES   74.8  74.1   0.0 176.0   56.3
+Jamie Smith            ENG WK    0.58     NO   64.7  85.6   0.0 182.0   43.3
+Sonny Baker            ENG BOWL  0.62     NO   57.5  64.7   0.0 149.0   41.3
+Brydon Carse           ENG BOWL  0.36    YES   56.4  88.6   0.0 197.0   34.3
+Ollie Pope             ENG BAT   0.42    YES   44.2  72.7   0.0 150.0   26.0
+Dane Paterson          SA  BOWL  0.28     NO   33.9  65.5   0.0 138.0   17.5
+Keshav Maharaj         SA  BOWL  0.28    YES   30.9  59.7   0.0 126.0   16.0
+Corbin Bosch           SA  AR    0.20    YES   33.7  80.6   0.0 158.0   13.6
+Jack Leach             ENG BOWL  0.25    YES   24.5  51.5   0.0 104.0   11.6
+Sam Cook               ENG BOWL  0.20    YES   22.7  53.5   0.0 100.1    9.3
+James Rew              ENG WK    0.12    YES   11.6  41.3   0.0  29.0    1.3
+Zubayr Hamza           SA  BAT   0.08    YES    6.1  25.4   0.0   0.0   -0.2
+
+[2] OPTIMAL BALANCED SUBMISSION (lambda = 0.25)
+------------------------------------------------------------------------------------
+PLAYING XI:
+   1. Marco Jansen         (SA, AR  ) | pPlay=0.97 | Raw=193.4 (Bat 83.8, Bowl 100.5, Fld  9.1) | Eff=386.8 [CAPTAIN 2.0x]
+   2. Gus Atkinson         (ENG, BOWL) | pPlay=0.90 | Raw=173.1 (Bat 62.7, Bowl 104.7, Fld  5.6) | Eff=259.6 [VICE-CAPTAIN 1.5x]
+   3. Kagiso Rabada        (SA, BOWL) | pPlay=0.98 | Raw=167.7 (Bat 32.0, Bowl 131.4, Fld  4.3) | Eff=167.7
+   4. Joe Root             (ENG, BAT ) | pPlay=0.99 | Raw=163.5 (Bat 147.9, Bowl  4.9, Fld 10.7) | Eff=163.5
+   5. Ryan Rickelton       (SA, WK  ) | pPlay=0.99 | Raw=155.7 (Bat 118.9, Bowl  0.0, Fld 36.8) | Eff=155.7
+   6. Simon Harmer         (SA, BOWL) | pPlay=0.92 | Raw=150.8 (Bat 36.9, Bowl 107.8, Fld  6.2) | Eff=150.8
+   7. Ollie Robinson       (ENG, BOWL) | pPlay=0.88 | Raw=148.2 (Bat 41.7, Bowl 102.8, Fld  3.7) | Eff=148.2
+   8. Marques Ackerman     (SA, BAT ) | pPlay=0.95 | Raw=148.9 (Bat 141.6, Bowl  0.0, Fld  7.3) | Eff=148.9
+   9. Wiaan Mulder         (SA, AR  ) | pPlay=0.95 | Raw=137.9 (Bat 89.1, Bowl 39.0, Fld  9.8) | Eff=137.9
+  10. Harry Brook          (ENG, BAT ) | pPlay=0.97 | Raw=139.3 (Bat 125.8, Bowl  0.0, Fld 13.4) | Eff=139.3
+  11. Jordan Cox           (ENG, WK  ) | pPlay=0.94 | Raw=135.6 (Bat 99.1, Bowl  0.0, Fld 36.5) | Eff=135.6
+Constraints Check: WK=2, BAT=3, AR=2, BOWL=4 | SA=6, ENG=5 -> VALID
+
+FIVE-PLAYER BENCH (Strictly Non-2nd-Test Eligible, +25 pts if Named in 3rd Test XI):
+  B1. Liam Patterson-White   (ENG, BOWL) | pPlay=0.68 | Expected Bonus = +17.00 pts
+  B2. Ollie Pope             (ENG, BAT ) | pPlay=0.42 | Expected Bonus = +10.50 pts
+  B3. Brydon Carse           (ENG, BOWL) | pPlay=0.36 | Expected Bonus = + 9.00 pts
+  B4. Keshav Maharaj         (SA, BOWL) | pPlay=0.28 | Expected Bonus = + 7.00 pts
+  B5. Corbin Bosch           (SA, AR  ) | pPlay=0.20 | Expected Bonus = + 5.00 pts
+Bench Check: Total=5, SA=2 (<=3), ENG=3 (<=3), 2nd-Test Overlap=0 -> VALID
+
+[3] EXPECTED TEAM PERFORMANCE & RISK METRICS (10,000 SIMULATIONS)
+------------------------------------------------------------------------------------
+Balanced (lambda=0.25) [SELECTED] | Mean: 2044.8 (XI 1996.6 + Bench 48.3) | SD: 414.4 | P10: 1530.0 | CVaR10: 1379.4 | P50: 2018.2 | P90: 2582.6
+    -> C: Marco Jansen | VC: Gus Atkinson
+Aggressive (lambda=0.00, Max EV)  | Mean: 2045.3 (XI 1978.9 + Bench 66.4) | SD: 422.7 | P10: 1535.0 | CVaR10: 1374.7 | P50: 2014.5 | P90: 2599.5
+    -> C: Marco Jansen | VC: Gus Atkinson
+Conservative (lambda=0.50)        | Mean: 2042.1 (XI 1993.8 + Bench 48.3) | SD: 408.4 | P10: 1540.5 | CVaR10: 1391.7 | P50: 2018.0 | P90: 2576.6
+    -> C: Marco Jansen | VC: Kagiso Rabada
+
+[4] SCENARIO STRESS TESTS (SELECTED BALANCED TEAM)
+------------------------------------------------------------------------------------
+Base Newlands (Historical) | Mean: 2048.1 | SD: 418.9 | P10: 1524.0 | P50: 2025.0 | P90: 2598.5
+Seam-Heavy Green Top       | Mean: 1938.2 | SD: 378.3 | P10: 1466.0 | P50: 1927.0 | P90: 2433.0
+Flat Batting-Friendly      | Mean: 2178.5 | SD: 465.5 | P10: 1609.0 | P50: 2139.5 | P90: 2784.6
+Day 4-5 Spin-Assisted      | Mean: 1976.6 | SD: 398.0 | P10: 1483.0 | P50: 1957.0 | P90: 2491.6
+Pace Rotation Shock (-20%) | Mean: 1963.8 | SD: 423.9 | P10: 1441.5 | P50: 1942.5 | P90: 2517.1
+
+[5] JOINT BENCH OPPORTUNITY-COST CHECK: SIMON HARMER (XI vs BENCH)
+------------------------------------------------------------------------------------
+Optimal Placement for Simon Harmer: PLAYING XI
+  Harmer Individual EV = 150.8 pts | Bench EV = +23.0 pts
